@@ -1,0 +1,10 @@
+{
+  "windburstexplosion": {
+    "sounds": [
+      {
+        "name": "wind_charges_port:generic_wind_burst2_je1_be1",
+        "stream": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:gunpowder"
+    },
+    "b": {
+      "item": "wind_charges_port:wind_charge"
+    }
+  },
+  "result": {
+    "item": "wind_charges_port:wind_bomb",
+    "count": 4
+  }
+}

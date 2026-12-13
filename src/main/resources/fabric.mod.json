@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "wind_charges_port",
+  "version": "1.0.0",
+  "name": "Wind Charges Port",
+  "description": "Unofficial Fabric 1.16.5 port",
+  "authors": ["arnau", "MCreator"],
+  "license": "AFL-3.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.mcreator.windchargesport.WindMod"],
+    "client": ["net.mcreator.windchargesport.WindClient"]
+  },
+  "depends": { "fabricloader": ">=0.14.0", "minecraft": "1.16.5", "java": ">=8", "fabric": "*" }
+}
